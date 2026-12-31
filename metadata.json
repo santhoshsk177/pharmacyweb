@@ -1,0 +1,6 @@
+{
+  "name": "SmartCare Pharmacy – Powered by ODA AI",
+  "description": "Your Health, Our Priority. Full-stack online pharmacy with verified medicine catalogue, prescription verification, Razorpay test-mode checkout, admin console, and ODA bilingual AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
